@@ -1,0 +1,19 @@
+@MiPrimerAPI_HostAddress = http://localhost:5000
+
+GET {{MiPrimerAPI_HostAddress}}/api/product
+Accept: application/json
+
+###
+
+POST {{MiPrimerAPI_HostAddress}}/api/product
+Content-Type: application/json
+
+{
+  "name": "Laptop",
+  "price": 850.00
+}
+
+###
+
+GET {{MiPrimerAPI_HostAddress}}/api/external/users
+Accept: application/json
